@@ -1,5 +1,7 @@
 const Joi = require("joi");
 
+const NAME_PATTERN = /^[\p{L}]+(?:[ '\u2019-][\p{L}]+)*$/u;
+
 const userSchema = Joi.object({
   nickName: Joi.string()
     .trim()
@@ -8,28 +10,33 @@ const userSchema = Joi.object({
     .messages({
       "string.empty": "Nickname es obligatorio",
       "any.required": "Nickname es obligatorio",
+      "string.min": "El nickname debe tener al menos 3 caracteres",
     }),
 
   firstName: Joi.string()
     .trim()
     .min(2)
     .max(50)
-    .pattern(/^[\p{L}\s'-]+$/u)
+    .pattern(NAME_PATTERN)
     .required()
     .messages({
       "string.empty": "El nombre es obligatorio",
       "any.required": "El nombre es obligatorio",
+      "string.pattern.base":
+        "El nombre solo puede contener letras, espacios, guiones o apóstrofes",
     }),
   
   lastName: Joi.string()
     .trim()
     .min(2)
     .max(50)
-    .pattern(/^[\p{L}\s'-]+$/u)
+    .pattern(NAME_PATTERN)
     .required()
     .messages({
       "string.empty": "El apellido es obligatorio",
       "any.required": "El apellido es obligatorio",
+      "string.pattern.base":
+        "El apellido solo puede contener letras, espacios, guiones o apóstrofes",
     }),
   
   email: Joi.string()
