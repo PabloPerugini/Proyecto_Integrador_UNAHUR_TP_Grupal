@@ -3,6 +3,7 @@ const Joi = require("joi");
 const userSchema = Joi.object({
   nickName: Joi.string()
     .trim()
+    .min(3)
     .required()
     .messages({
       "string.empty": "Nickname es obligatorio",
@@ -13,6 +14,7 @@ const userSchema = Joi.object({
     .trim()
     .min(2)
     .max(50)
+    .pattern(/^[\p{L}\s'-]+$/u)
     .required()
     .messages({
       "string.empty": "El nombre es obligatorio",
@@ -23,6 +25,7 @@ const userSchema = Joi.object({
     .trim()
     .min(2)
     .max(50)
+    .pattern(/^[\p{L}\s'-]+$/u)
     .required()
     .messages({
       "string.empty": "El apellido es obligatorio",

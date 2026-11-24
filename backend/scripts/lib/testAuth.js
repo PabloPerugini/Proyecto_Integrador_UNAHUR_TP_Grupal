@@ -66,7 +66,7 @@ async function setupTestUser(tag) {
       password,
       email: `${nick}@example.com`,
       firstName: "Test",
-      lastName: "E2E",
+      lastName: "Prueba",
     },
   }));
   if (reg.status !== 200 && reg.status !== 201) {
