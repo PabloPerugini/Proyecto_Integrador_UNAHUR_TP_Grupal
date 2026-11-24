@@ -29,7 +29,7 @@ Una vez iniciado:
 
 ```bash
 npm test                  # 45 pruebas unitarias con node:test (9 archivos)
-npm run test:jest         # 24 pruebas Jest
+npm run test:jest         # 50 pruebas Jest, Supertest (8 archivos)
 npm run validar           # cobertura + golden --check + salud + masiva + correlativas
 npm run test:cobertura    # 56 PDFs: 46 en la referencia + 10 excluidos con motivo (sin API)
 npm run test:planes       # E2E de los 29 planes (las 17 correlativas quedan SKIP)

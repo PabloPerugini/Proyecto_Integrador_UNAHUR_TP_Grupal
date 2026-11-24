@@ -151,7 +151,7 @@ Garantizar que la aplicación web (React) y su API REST (Node/Express + MongoDB 
 
 - **Cobertura del corpus:** `npm run test:cobertura` → `cobertura OK: 56 PDFs = 46 en referencia (con golden) + 10 excluidos con motivo`; no quedan PDFs sin clasificar.
 - **Golden:** `npm run snapshot:planes -- --check` → **46/46 SIN DIFERENCIAS** (29 planes + 17 correlativas).
-- **Unitarios backend:** `npm test` **45/45** en 9 archivos; `npm run test:jest` **24/24**.
+- **Unitarios backend:** `npm test` **45/45** en 9 archivos; `npm run test:jest` **24/24**. **VERIFICACION 19/11:** `npm run test:jest` **50/50** (Jest y Supertest, sin pruebas saltadas).
 - **Masiva:** `npm run test:planes` → **OK=28 + OK-IA=1 + WARN=0 + FAIL=0 + SKIP=17** (total 46); las 17 correlativas se derivan al test dedicado.
 - **Correlatividades:** `npm run test:correlativas` → **OK=11 + WARN=6 + FAIL=0 + SKIP=0** (17 pares). Nueve planes quedan al 100%; Biología 37/39 (94,9%) y Letras 37/38 (97,4%) cierran en OK. Los WARN son Obstetricia 23/35 (65,7%), Nutrición 41/48 (85,4%), Diseño Industrial 32/38 (84,2%), Gestión del Mantenimiento 27/31 (87,1%), Mantenimiento Hospitalario 14/19 (73,7%) y Kinesiología 41/41 (duplicado de slug deduplicado en el test, sin cambio de parser).
 - **Salud:** `npm run test:salud` → Kinesiología 47, Obstetricia 39, Enfermería 41, Nutrición 52; controles negativos 400/400. El preview genérico de Nutrición responde 422 (limitación conocida del test de salud); su par de correlatividades queda cubierto por `test:correlativas` (41/48).

@@ -58,7 +58,7 @@ docker compose up --build
 ```bash
 cd backend
 npm test                  # 45 pruebas unitarias
-npm run test:jest         # 24 pruebas Jest
+npm run test:jest         # 50 pruebas Jest, Supertest (8 archivos)
 npm run validar           # todo: cobertura + golden --check + salud + masiva + correlativas (necesita API + corpus)
 npm run test:cobertura    # 56 PDFs: 46 en la referencia + 10 excluidos con motivo (sin API)
 npm run test:planes       # carga E2E de los 29 planes por la API real (las 17 correlativas quedan SKIP)
