@@ -1,0 +1,412 @@
+{
+  "planHash": "15209dd7f03aa3cd20b8e63790cd30275940cf1d03e736f2fa6aea93a67bc8f6",
+  "phase": "baseline",
+  "recordedAtUtc": "2026-12-13T22:56:26.8784054Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 50743,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E frontend@0.0.0 build\r\n\u003E tsc -b \u0026\u0026 vite build\r\n\r\n\u001B[36mvite v8.2.2 \u001B[32mbuilding client environment for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u2713 576 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\ndist/index.html                             1.35 kB \u2502 gzip:  0.60 kB\r\ndist/assets/elk-worker.min-r_yRvuMO.js  1,595.33 kB\r\ndist/assets/Faq-Ba4EPUJ5.css                4.74 kB \u2502 gzip:  1.40 kB\r\ndist/assets/PlanGraph-BvO8OblT.css         28.56 kB \u2502 gzip:  4.99 kB\r\ndist/assets/index-BE4KogrP.css            307.84 kB \u2502 gzip: 44.26 kB\r\ndist/assets/PlanBoard-Dwsld19R.js           0.17 kB \u2502 gzip:  0.16 kB\r\ndist/assets/Error404-DYaxyh33.js            0.41 kB \u2502 gzip:  0.28 kB\r\ndist/assets/Table-CzAOLBa0.js               0.65 kB \u2502 gzip:  0.40 kB\r\ndist/assets/MessageBanner-CzSuhFEB.js       0.72 kB \u2502 gzip:  0.43 kB\r\ndist/assets/ThemeProvider-D7uaSetv.js       1.19 kB \u2502 gzip:  0.61 kB\r\ndist/assets/PdfDropzone-KqGRaDar.js         2.15 kB \u2502 gzip:  1.06 kB\r\ndist/assets/Card-CbwiZiet.js                2.33 kB \u2502 gzip:  0.74 kB\r\ndist/assets/client-DmIBvB3Q.js              2.48 kB \u2502 gzip:  1.27 kB\r\ndist/assets/Alert-hfHNOPfm.js               3.40 kB \u2502 gzip:  1.70 kB\r\ndist/assets/AdminUsers-N5u9bAxF.js          3.54 kB \u2502 gzip:  1.27 kB\r\ndist/assets/Form-D3oXpfGC.js                6.36 kB \u2502 gzip:  2.37 kB\r\ndist/assets/jsx-runtime-Cg1tPiuy.js         8.82 kB \u2502 gzip:  3.39 kB\r\ndist/assets/Faq-B1tUosPS.js                11.11 kB \u2502 gzip:  4.09 kB\r\ndist/assets/studyPlans-DYTNhdGN.js         15.49 kB \u2502 gzip:  5.41 kB\r\ndist/assets/PlanAdmin-DeoQM0N6.js          18.94 kB \u2502 gzip:  5.74 kB\r\ndist/assets/MyProgress-CNO25m4V.js         27.11 kB \u2502 gzip:  8.01 kB\r\ndist/assets/Dropdown-niZPo_bb.js           34.53 kB \u2502 gzip: 12.70 kB\r\ndist/assets/UploadPlan-D-KnP6ja.js         55.96 kB \u2502 gzip: 15.74 kB\r\ndist/assets/PlanGraph-DXbNEwBN.js         236.39 kB \u2502 gzip: 76.23 kB\r\ndist/assets/index-DjiiPIWG.js             291.93 kB \u2502 gzip: 90.82 kB\r\n\r\n\u001B[32m\u2713 built in 893ms\u001B[39m\r\n",
+        "durationMs": 10171
+      },
+      {
+        "name": "lint",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E frontend@0.0.0 lint\r\n\u003E eslint .\r\n\r\n\r\nC:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend\\src\\pages\\PlanAdmin.tsx\r\n  66:6  warning  React Hook useEffect has missing dependencies: \u0027careerId\u0027, \u0027id\u0027, \u0027navigate\u0027, and \u0027setCareerId\u0027. Either include them or remove the dependency array  react-hooks/exhaustive-deps\r\n\r\nC:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend\\src\\pages\\PlanGraph.tsx\r\n  686:6  warning  React Hook useEffect has a missing dependency: \u0027setSelectedCareerId\u0027. Either include it or remove the dependency array                                                                 react-hooks/exhaustive-deps\r\n  849:7  warning  React Hook useMemo has a missing dependency: \u0027graph\u0027. Either include it or remove the dependency array                                                                                 react-hooks/exhaustive-deps\r\n  909:6  warning  React Hook useMemo has missing dependencies: \u0027MAP_MARGINS.bottom\u0027, \u0027MAP_MARGINS.left\u0027, \u0027MAP_MARGINS.right\u0027, and \u0027MAP_MARGINS.top\u0027. Either include them or remove the dependency array  react-hooks/exhaustive-deps\r\n\r\n\u2716 4 problems (0 errors, 4 warnings)\r\n\r\n",
+        "durationMs": 14841
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E frontend@0.0.0 test:faq\r\n\u003E node --experimental-strip-types --test tests/faqSearch.test.mjs\r\n\r\n\u2714 normaliza may\u00FAsculas y tildes al comparar (1.9017ms)\r\n\u2714 busca por tags (0.3021ms)\r\n\u2714 sin resultados devuelve array vac\u00EDo (1.75ms)\r\n\u2714 consulta vac\u00EDa devuelve todas (0.5533ms)\r\n\u2714 encuentra contenido acentuado con una consulta sin tildes (0.2931ms)\r\n\u2714 una consulta compuesta solo por palabras vac\u00EDas no devuelve resultados (0.2022ms)\r\n\u2714 encuentra la respuesta sobre el orden sugerido (0.5996ms)\r\n\u2714 encuentra la respuesta sobre los requisitos para cursar (0.6213ms)\r\n\u2714 encuentra las respuestas sobre cr\u00E9ditos y registro de actividades ACA (1.0838ms)\r\n\u2714 las preguntas de USER solo incluyen acciones disponibles para su rol (0.4637ms)\r\n\u2714 ADMIN conserva las preguntas exclusivas de administraci\u00F3n (0.693ms)\r\n\u2139 tests 11\r\n\u2139 suites 0\r\n\u2139 pass 11\r\n\u2139 fail 0\r\n\u2139 cancelled 0\r\n\u2139 skipped 0\r\n\u2139 todo 0\r\n\u2139 duration_ms 210.672\r\n",
+        "durationMs": 977,
+        "testResults": {
+          "testFramework": "unknown",
+          "runnerDetectedFrom": "none",
+          "testsTotal": 0,
+          "testsPassed": 0,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": true
+        }
+      },
+      {
+        "name": "test-status",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E frontend@0.0.0 test:status\r\n\u003E node --experimental-strip-types --test tests/progressStatus.test.mjs\r\n\r\n\u2714 calcula disponibilidad a partir de las correlativas (1.8564ms)\r\n\u2714 respeta el nivel requerido y propaga progreso sustentado (0.3032ms)\r\n\u2714 una correlativa aprobada habilita la siguiente aunque pierda estado un requisito anterior (0.2455ms)\r\n\u2714 mantiene bloqueado el nuevo avance que depende de una materia libre (0.2601ms)\r\n\u2714 Sin preservar avances, bloquea la materia que perdi\u00F3 su correlativa (0.2423ms)\r\n\u2139 tests 5\r\n\u2139 suites 0\r\n\u2139 pass 5\r\n\u2139 fail 0\r\n\u2139 cancelled 0\r\n\u2139 skipped 0\r\n\u2139 todo 0\r\n\u2139 duration_ms 210.8969\r\n",
+        "durationMs": 935
+      },
+      {
+        "name": "test-graph",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E frontend@0.0.0 test:graph\r\n\u003E node --experimental-strip-types --test tests/graphHighlight.test.mjs\r\n\r\n\u2714 devuelve solo sucesores directos del nodo seleccionado (2.5569ms)\r\n\u2714 el resaltado usa el token del orden sugerido (0.3191ms)\r\n\u2714 ti\u00F1e trazos SVG sin reemplazar el fondo ni los trazos transparentes (0.6216ms)\r\n\u2714 escapa colores antes de insertarlos en el SVG (0.4121ms)\r\n\u2139 tests 4\r\n\u2139 suites 0\r\n\u2139 pass 4\r\n\u2139 fail 0\r\n\u2139 cancelled 0\r\n\u2139 skipped 0\r\n\u2139 todo 0\r\n\u2139 duration_ms 206.7354\r\n",
+        "durationMs": 937
+      },
+      {
+        "name": "test-layout",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E frontend@0.0.0 test:layout\r\n\u003E node --experimental-strip-types --test tests/academicEdgeLayout.test.mjs\r\n\r\n\u2714 devuelve un layout vac\u00EDo cuando no hay columnas acad\u00E9micas (3.0094ms)\r\n\u2714 redondea esquinas sin alterar segmentos rectos (0.5508ms)\r\n\u2714 elimina puntos consecutivos duplicados al construir la ruta (0.3533ms)\r\n\u2139 tests 3\r\n\u2139 suites 0\r\n\u2139 pass 3\r\n\u2139 fail 0\r\n\u2139 cancelled 0\r\n\u2139 skipped 0\r\n\u2139 todo 0\r\n\u2139 duration_ms 218.1543\r\n",
+        "durationMs": 1005
+      },
+      {
+        "name": "test-subjects",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E frontend@0.0.0 test:subjects\r\n\u003E node --experimental-strip-types --test tests/planSubjectName.test.mjs\r\n\r\n\u2714 prioriza el nombre visible del plan sobre el nombre del cat\u00E1logo (1.3153ms)\r\n\u2714 usa el nombre del cat\u00E1logo si el override est\u00E1 vac\u00EDo (0.3541ms)\r\n\u2714 usa el c\u00F3digo si no hay override ni materia poblada (0.274ms)\r\n\u2714 usa el nombre de respaldo si faltan los dem\u00E1s valores (0.2169ms)\r\n\u2139 tests 4\r\n\u2139 suites 0\r\n\u2139 pass 4\r\n\u2139 fail 0\r\n\u2139 cancelled 0\r\n\u2139 skipped 0\r\n\u2139 todo 0\r\n\u2139 duration_ms 196.7634\r\n",
+        "durationMs": 962
+      },
+      {
+        "name": "test-color",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E frontend@0.0.0 test:color\r\n\u003E node --experimental-strip-types --test tests/color.test.mjs\r\n\r\n\u2714 parseCssColor entiende hex, rgb y oklch (3.7586ms)\r\n\u2714 parseCssColor rechaza lo que no entiende (0.4576ms)\r\n\u2714 toHex normaliza y convierte oklch (0.3678ms)\r\n\u2714 contrastRatio coincide con WCAG (0.3708ms)\r\n\u2714 contrastText elige el color que contrasta (0.3355ms)\r\n\u2714 readToken no rompe fuera del navegador (0.3639ms)\r\n\u2139 tests 6\r\n\u2139 suites 0\r\n\u2139 pass 6\r\n\u2139 fail 0\r\n\u2139 cancelled 0\r\n\u2139 skipped 0\r\n\u2139 todo 0\r\n\u2139 duration_ms 202.367\r\n",
+        "durationMs": 923
+      },
+      {
+        "name": "test-theme",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E frontend@0.0.0 test:theme\r\n\u003E node --experimental-strip-types --test tests/colorTokens.test.mjs tests/instituteColors.test.mjs tests/statusColors.test.mjs\r\n\r\n\u2714 todos los tokens referenciados existen en ambos temas (5.0834ms)\r\n\u2714 pares base cumplen AA en claro y oscuro (5.6031ms)\r\n\u2714 se\u00F1ales del grafo cumplen 3:1 en claro y oscuro (3.1635ms)\r\n\u2714 cada estado define bg, border, text y solid en ambos temas (2.4822ms)\r\n\u2714 presupuesto de selectores dark (20.7038ms)\r\n\u2714 no hay literales fuera de tokens (23.2716ms)\r\n\u2714 los institutos conocidos devuelven su token (1.4567ms)\r\n\u2714 la DB gana y el desconocido cae al verde (0.2215ms)\r\n\u2714 la portada conocida usa gradiente y tinta (1.0466ms)\r\n\u2714 la portada de DB usa fondo plano y texto contrastado (0.6848ms)\r\n\u2714 el instituto desconocido cae al gradiente de marca (0.2566ms)\r\n\u2714 statusColor devuelve tokens, no hex (1.7475ms)\r\n\u2714 statusBorder cubre los seis estados (0.9567ms)\r\n\u2714 los SVG de estado usan currentColor y no traen literales (2.8476ms)\r\n\u2139 tests 14\r\n\u2139 suites 0\r\n\u2139 pass 14\r\n\u2139 fail 0\r\n\u2139 cancelled 0\r\n\u2139 skipped 0\r\n\u2139 todo 0\r\n\u2139 duration_ms 273.4148\r\n",
+        "durationMs": 995
+      },
+      {
+        "name": "home-page-responds",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\r\n\u003Chtml lang=\u0022es\u0022\u003E\r\n  \u003Chead\u003E\n    \u003Cscript type=\u0022module\u0022\u003Eimport { injectIntoGlobalHook } from \u0022/@react-refresh\u0022;\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () =\u003E {};\nwindow.$RefreshSig$ = () =\u003E (type) =\u003E type;\u003C/script\u003E\n\n    \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\r\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\r\n    \u003Clink rel=\u0022icon\u0022 type=\u0022image/png\u0022 href=\u0022/favicon.png\u0022 id=\u0022app-icon\u0022 /\u003E\r\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0, viewport-fit=cover\u0022 /\u003E\r\n    \u003Cmeta name=\u0022description\u0022 content=\u0022Gradify: plane\u00E1 tu carrera, segu\u00ED tus correlatividades y tu avance acad\u00E9mico.\u0022 /\u003E\r\n    \u003Cmeta name=\u0022theme-color\u0022 content=\u0022#f3f4f9\u0022 /\u003E\r\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.googleapis.com\u0022 /\u003E\r\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.gstatic.com\u0022 crossorigin /\u003E\r\n    \u003Clink\r\n      href=\u0022https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800\u0026display=swap\u0022\r\n      rel=\u0022stylesheet\u0022\r\n    /\u003E\r\n    \u003Ctitle\u003EGradify\u003C/title\u003E\r\n  \u003C/head\u003E\r\n  \u003Cbody\u003E\r\n    \u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\r\n    \u003Cscript type=\u0022module\u0022 src=\u0022/src/main.tsx\u0022\u003E\u003C/script\u003E\r\n  \u003C/body\u003E\r\n\u003C/html\u003E\r\n\n--- server output ---\nnpm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E frontend@0.0.0 dev\r\n\u003E vite --host 127.0.0.1\r\n\r\n\r\n  \u001B[32m\u001B[1mVITE\u001B[22m v8.2.2\u001B[39m  \u001B[2mready in \u001B[0m\u001B[1m444\u001B[22m\u001B[2m\u001B[0m ms\u001B[22m\r\n\r\n  \u001B[32m\u279C\u001B[39m  \u001B[1mLocal\u001B[22m:   \u001B[36mhttp://127.0.0.1:\u001B[1m5173\u001B[22m/\u001B[39m\r\n",
+        "durationMs": 1632
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "ci"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 5952,
+          "Completed": true,
+          "ProcessesObserved": 5,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 21060,
+          "Completed": true,
+          "ProcessesObserved": 11,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "lint",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 18756,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "test:faq"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 9844,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "test-status",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "test:status"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 30352,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "test-graph",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "test:graph"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 22972,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "test-layout",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "test:layout"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 27848,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "test-subjects",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "test:subjects"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 9820,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "test-color",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "test:color"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 5456,
+          "Completed": true,
+          "ProcessesObserved": 8,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "test-theme",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "test:theme"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 11092,
+          "Completed": true,
+          "ProcessesObserved": 10,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "home-page-responds",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1"
+        ],
+        "cwd": "C:\\Users\\pablo\\OneDrive\\Desktop\\Licenciatura informatica\\Cursos ACA\\ACA Proyecto integrador Programaci\u00F3n - Inform\u00E1tica\\Projecto_Integrador_ACA_UNAHUR_TP_Grupal_v_1.0\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.12.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.20.0",
+        "cleanup": {
+          "RootProcessId": 12144,
+          "Completed": true,
+          "ProcessesObserved": 10,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
