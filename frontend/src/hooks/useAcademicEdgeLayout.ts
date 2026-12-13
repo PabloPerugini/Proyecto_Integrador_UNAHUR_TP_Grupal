@@ -1,12 +1,13 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import type { Node, NodeChange } from '@xyflow/react';
+import type { Node, OnNodesChange } from '@xyflow/react';
 import ELK from 'elkjs/lib/elk-api';
 import elkWorkerUrl from 'elkjs/lib/elk-worker.min.js?url';
 import { layoutAcademicEdges, type AcademicLayout, type AcademicLayoutNode } from '../utils/academicEdgeLayout';
 
 export function useAcademicEdgeLayout(nodes: Node[], edges: readonly { id: string; source: string; target: string }[]) {
   const [sizes, setSizes] = useState<Record<string, { width: number; height: number }>>({});
-  const onNodesChange = useCallback((changes: NodeChange[]) => {
+  const onNodesChange = useCallback<OnNodesChange>((changeSet) => {
+    const changes = changeSet.toArray();
     const dimensions = changes.filter(change => change.type === 'dimensions' && change.dimensions);
     if (!dimensions.length) return;
     setSizes(previous => {

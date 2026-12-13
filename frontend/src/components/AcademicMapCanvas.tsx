@@ -10,8 +10,8 @@ import {
   type Edge,
   type EdgeProps,
   type Node,
-  type NodeChange,
   type NodeMouseHandler,
+  type OnNodesChange,
   type NodeProps,
   type NodeTypes,
 } from '@xyflow/react';
@@ -151,7 +151,8 @@ export default function AcademicMapCanvas({
     }),
   ], [groups, nodes, placedById, measuredSizes]);
 
-  const onNodesChange = useCallback((changes: NodeChange[]) => {
+  const onNodesChange = useCallback<OnNodesChange>((changeSet) => {
+    const changes = changeSet.toArray();
     const dimensions = changes.filter((c) => c.type === 'dimensions' && c.dimensions && subjectById.has(c.id));
     if (dimensions.length) {
       setMeasurements((previous) => {

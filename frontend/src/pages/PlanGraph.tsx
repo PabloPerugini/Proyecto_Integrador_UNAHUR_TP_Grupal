@@ -1367,7 +1367,7 @@ export default function PlanGraph({ initialView = 'grafo' }: { initialView?: 'gr
                 minZoom={0.38}
                 nodesDraggable={false}
                 panOnDrag={true}
-                nodeClickDistance={7}
+                paneDragThreshold={7}
                 defaultEdgeOptions={{
                   type: 'academic',
                 }}
