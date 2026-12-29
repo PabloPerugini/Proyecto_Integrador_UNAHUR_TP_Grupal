@@ -23,7 +23,6 @@ import {
 export default function AppSidebar() {
   const { user } = useAuth();
   const isUsersRoute = useMatch('/admin/users/*') !== null;
-  const isGraphRoute = useMatch('/grafo/*') !== null;
   const { careerId, setCareerId, enrollmentRevision } = useCareerSelection();
   const { pathname } = useLocation();
   const navigate = useNavigate();
@@ -149,7 +148,6 @@ export default function AppSidebar() {
       sectionLabel="Explorar"
       sectionContent={planSelector}
       brandTo="/"
-      mobileTitle={isGraphRoute ? 'Mapa de correlatividades' : undefined}
     >
       {isAdmin && (
         <>

@@ -1032,6 +1032,8 @@ a {
     flex: 1 1 100%;
     justify-content: flex-start;
     max-width: none;
+    width: 100%;
+    min-width: 0;
     padding-left: 70px;
   }
 }
@@ -1055,10 +1057,14 @@ a {
     font-size: 0.98rem;
   }
   .plan-row__actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     padding-left: 0;
   }
   .plan-row__actions .btn {
-    flex: 1 1 calc(50% - 8px);
+    width: 100%;
+    min-width: 0;
+    white-space: normal;
   }
   .plan-add {
     gap: 12px;

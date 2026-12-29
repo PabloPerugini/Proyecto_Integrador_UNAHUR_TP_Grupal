@@ -240,6 +240,15 @@
   .plan-progress-summary__actions { flex: 1 1 100%; justify-content: flex-end; margin-left: 0; padding: 8px 0 0; border: 0; border-top: 1px solid var(--color-border); }
 }
 
+@media (min-width: 1400px) {
+  .plan-progress-summary { flex-wrap: nowrap; gap: 8px; }
+  .plan-progress-summary__stats { flex-wrap: nowrap; gap: 4px; }
+  .plan-progress-summary__stat { gap: 4px; padding-inline: 4px; font-size: 11px; }
+  .plan-progress-summary__stat strong { font-size: 11px; }
+  .plan-progress-summary__actions { flex: 0 0 auto; gap: 6px; margin-left: auto; padding-left: 6px; }
+  .plan-progress-summary__actions .plan-map-action { padding-inline: 0.5rem !important; font-size: 0.875rem; white-space: nowrap; }
+}
+
 .plan-graph .react-flow__node-plan {
   cursor: default;
 }

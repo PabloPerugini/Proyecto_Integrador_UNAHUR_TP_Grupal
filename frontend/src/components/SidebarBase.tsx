@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { Offcanvas } from 'react-bootstrap';
-import ThemeToggle from './ThemeToggle';
 import GradifyLogo from './GradifyLogo';
 import { IconMenu } from './icons';
 import type { ReactNode } from 'react';
@@ -19,7 +18,6 @@ interface SidebarBaseProps {
   sectionLabel: string;
   sectionContent?: ReactNode;
   brandTo: string;
-  mobileTitle?: string;
   children?: ReactNode;
 }
 
@@ -27,7 +25,7 @@ function GradifyMark() {
   return <GradifyLogo className="sidebar__brand-logo" />;
 }
 
-export default function SidebarBase({ nav, sectionLabel, sectionContent, brandTo, mobileTitle, children }: SidebarBaseProps) {
+export default function SidebarBase({ nav, sectionLabel, sectionContent, brandTo, children }: SidebarBaseProps) {
   const [open, setOpen] = useState(false);
   const [collapsed, setCollapsed] = useState(() => {
     try { return localStorage.getItem('gradify-sidebar-collapsed') === 'true'; }
@@ -91,18 +89,14 @@ export default function SidebarBase({ nav, sectionLabel, sectionContent, brandTo
       </aside>
 
       {/* Mobile top bar + offcanvas */}
-      <div className={`m-topbar${mobileTitle ? ' m-topbar--page-title' : ''}`}>
+      <div className="m-topbar">
         <button type="button" className="m-topbar__burger" aria-label="Abrir menú" onClick={() => setOpen(true)}>
           <IconMenu />
         </button>
-        <NavLink to={brandTo} className="m-topbar__brand" aria-label={mobileTitle ? 'Ir al inicio' : undefined}>
+        <NavLink to={brandTo} className="m-topbar__brand">
           <GradifyMark />
           <span className="m-topbar__brand-name">Gradify</span>
         </NavLink>
-        {mobileTitle && <h1 className="m-topbar__title">{mobileTitle}</h1>}
-        <span className="m-topbar__theme ms-auto">
-          <ThemeToggle />
-        </span>
       </div>
 
       <Offcanvas show={open} onHide={() => setOpen(false)} placement="start" scroll={false} backdrop>
